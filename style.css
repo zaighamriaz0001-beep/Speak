@@ -1,0 +1,33 @@
+body{
+    background: linear-gradient(to left, pink, blue);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: row;
+    gap: 20px;
+}
+input{
+    border: none;
+    border-bottom: 2px solid red;
+    height: 30px;
+    font-family: cursive;
+}
+button{
+    padding: 10px 20px;
+    font-family: monospace;
+    background: linear-gradient(to left, #a7e6f8, #f8ca8e);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input:focus{
+    outline: none;
+    border-bottom: 2px solid yellow;
+}
+button:active{
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
